@@ -1,6 +1,6 @@
 # NAME: Advertising_CN
 # GENERATED-FOR: Anywhere Routing Rule Set
-# RULES: 3142
+# RULES: 3143
 # SOURCE: Loyalsoldier/v2ray-rules-dat
 
 name = Advertising_CN
@@ -182,9 +182,7 @@ routing = 2
 2, 21.zhaozongjie.com
 2, 222aa333bb.com
 2, 223qu6jnqv.com
-2, 224oztn8dq.com
 2, 22n5xlc6n0.com
-2, 22qcvn8hq.com
 2, 2345.com
 2, 23civw6cl.com
 2, 23cox7hu4.com
@@ -195,6 +193,7 @@ routing = 2
 2, 26io4qnxz.com
 2, 26yj3wme9q.com
 2, 283.laobanfa.com
+2, 28fszdygm6.com
 2, 29zle9rx4.com
 2, 2bguv53rv.com
 2, 2bwiihrajn.com
@@ -205,6 +204,7 @@ routing = 2
 2, 2haxnvf7i.com
 2, 2hlcovn7n.com
 2, 2hqxy07fw.com
+2, 2i93en16s9.com
 2, 2j9banjbst.com
 2, 2ju7b73ton.com
 2, 2ka41vagh.com
@@ -213,9 +213,7 @@ routing = 2
 2, 2nli0zswf.com
 2, 2orln75bry.com
 2, 2ormhhabgb.com
-2, 2pbskwnni.com
 2, 2r1jqii2c.com
-2, 2r2zhs64a7.com
 2, 2top98spp.shop
 2, 2w7urj3f2.com
 2, 2wg8pp90e.com
@@ -312,7 +310,6 @@ routing = 2
 2, 4vzi54g47.com
 2, 4w3ol467n.com
 2, 4w54d7rjg.com
-2, 4xdma060ad.com
 2, 4y13js.work
 2, 4z48fqo12n.com
 2, 5.ccutu.com
@@ -345,6 +342,7 @@ routing = 2
 2, 5cmog8sd8.com
 2, 5e9rwtjh1s.com
 2, 5eyal1g5a9.com
+2, 5fth4fidc4.com
 2, 5hi8d6076.com
 2, 5ho41ueq7w.com
 2, 5j01ouj0l.com
@@ -355,6 +353,7 @@ routing = 2
 2, 5n131lck8.com
 2, 5ntq14y5y.com
 2, 5p478n58i9.com
+2, 5pziu06m3k.com
 2, 5qnyx6k5w.com
 2, 5qpogztzt.com
 2, 5t5z6augl3.com
@@ -368,7 +367,6 @@ routing = 2
 2, 5xdz5pz072.com
 2, 5xg31saxfv.com
 2, 5y9nfpes.52pk.com
-2, 5yc8ui0n3j.com
 2, 5yqi3kg1g.com
 2, 605abezk8.com
 2, 609999.xyz
@@ -414,6 +412,8 @@ routing = 2
 2, 6spczz2hj1.com
 2, 6ulv19ce9.com
 2, 6uw4lcf0qu.com
+2, 6x0gmnmz4.com
+2, 6xu7at70ok.com
 2, 6y10di5jko.com
 2, 6zc7gvmavf.com
 2, 7011.stia.cn
@@ -435,6 +435,7 @@ routing = 2
 2, 7eehi3vqy3.com
 2, 7g761j2nc.com
 2, 7hc5zpcv6.com
+2, 7hls4nizt.com
 2, 7istqn6fh.com
 2, 7iwxojx1s.com
 2, 7k7k.com
@@ -469,7 +470,6 @@ routing = 2
 2, 8961.jianbihua.com
 2, 89y84ta6xg.com
 2, 8c2sxamc6w.com
-2, 8cjk04e7sb.com
 2, 8csgiuclxz.com
 2, 8eo93qj18r.com
 2, 8feichai.com
@@ -496,7 +496,6 @@ routing = 2
 2, 903jbw7lr6.com
 2, 9112rj8wo.com
 2, 918000.xyz
-2, 91pz9so28w.com
 2, 93692zubo66936.com
 2, 93cwt9hr8s.com
 2, 93gtx4pc2w.com
@@ -608,6 +607,7 @@ routing = 2
 2, a1.zhanzhang.net
 2, a2.xinhuanet.com
 2, a2put.chinaz.com
+2, a2qdbb2eoa.com
 2, a3.jandan.net
 2, a4k2h8jii.com
 2, a51wzxssu.com
@@ -895,16 +895,15 @@ routing = 2
 2, binaqathh.com
 2, biuisz9ss.com
 2, biz.gexing.com
-2, bj8g3fso1i.com
 2, bj9zvb5ih.com
 2, bjnyfav.xyz
 2, bjs.faxingzhan.com
 2, bjsr03odzu.com
+2, bkatroa.icu
 2, bkbntniwbhlntm.com
 2, blackhead35.com
 2, blogspot.com
 2, bm.h576.com
-2, bm1wk259np.com
 2, bmjs.xzw.com
 2, bmznrj7oi.com
 2, bn067lnkrb.com
@@ -964,7 +963,6 @@ routing = 2
 2, c5mwwyqfvi.com
 2, c6.friok.com
 2, c6nxtri65t.com
-2, c6ufggd57t.com
 2, c76us2sjda.com
 2, c7bijgz6zr.com
 2, c81.ipanocloud.com
@@ -1006,6 +1004,7 @@ routing = 2
 2, cftiqxg3mp.com
 2, cgcg01050ht.com
 2, cgihh.cn
+2, chachefa.com
 2, chemist68.top
 2, chengzijianzhan.cc
 2, chidir.com
@@ -1363,6 +1362,7 @@ routing = 2
 2, fl4md7mm8.com
 2, fl7i15bxzr.com
 2, fldlxx.icu
+2, fly0g99vw.com
 2, fmnmuuo7c.com
 2, fnrvva9u4z.com
 2, fnrx51ueo.com
@@ -1402,6 +1402,7 @@ routing = 2
 2, fwbvjxsmvznfpu.com
 2, fwlkegiqfn.icu
 2, fwlkokvvkx.icu
+2, fwujkh7jw.com
 2, fx8rurzhbf.com
 2, fxjs.2541.com
 2, fyi1v4fcw3.com
@@ -1437,7 +1438,6 @@ routing = 2
 2, gd.189.cn
 2, gd.ct10000.com
 2, gdbegok47.com
-2, gdcytv.cn
 2, gdfzcez6q.com
 2, gdt.qq.com
 2, gdyjs.com
@@ -1525,6 +1525,7 @@ routing = 2
 2, gzx2d0jvwm.com
 2, h1.cfxinxi.cn
 2, h1.kukuw.com
+2, h1.wk2.com
 2, h1cn8nwng.com
 2, h1tv22icy.com
 2, h1yfrt.com
@@ -1544,6 +1545,7 @@ routing = 2
 2, hc1kycrud.com
 2, hcbbsoss.oss-cn-hangzhou.aliyuncs.com
 2, hcf5yqdq3.com
+2, hcl6pwowqv.com
 2, hcp5dq18h.com
 2, hczj7w56k.top
 2, hd2o34yu8.com
@@ -1622,6 +1624,7 @@ routing = 2
 2, i3594uli4.com
 2, i5dtd6dfl.com
 2, i7kawpnwhb.com
+2, i82jic36v.com
 2, i96wgz4nmy.com
 2, i9oyj14fq.com
 2, ia3lxhd539.com
@@ -1762,6 +1765,7 @@ routing = 2
 2, jnno9y1a9.com
 2, jollyspring.com
 2, jotedd.icu
+2, jp3a3a6nzf.com
 2, jp532fdo5.com
 2, jpg1.oss-cn-beijing.aliyuncs.com
 2, jpgupp8mi.com
@@ -1811,6 +1815,8 @@ routing = 2
 2, k1.dancihu.com
 2, k1.wanwenwan.cn
 2, k56y7oxb3x.com
+2, k5w06v2yzh.com
+2, k6d.falang.net
 2, k6p5kaelz.com
 2, k7m4co459k.com
 2, k8t39fu2n.com
@@ -1831,6 +1837,7 @@ routing = 2
 2, kfjbitxzlhijfcenxejc.top
 2, kheejcqnll.com
 2, kheivutb.com
+2, kiuys812v6.com
 2, kiwihk.net
 2, kkh3e6ylwt.com
 2, klt2ojvew1.com
@@ -1899,7 +1906,6 @@ routing = 2
 2, llc9tfy4r.com
 2, lllencim.com
 2, lls11071ko.com
-2, lls11110ko.com
 2, llxjrt.icu
 2, lm.ijq.tv
 2, lm1.tuliu.com
@@ -2038,6 +2044,7 @@ routing = 2
 2, mtjaiko.com
 2, mtmkfjbitxzlhijfcenx.top
 2, mttpsy6666.cc
+2, multinomial25.com
 2, multiplicator98.com
 2, multiply06.com
 2, musclesaskewfeeding.com
@@ -2085,7 +2092,6 @@ routing = 2
 2, neurologist19.com
 2, news.fangdaijisuanqi.com
 2, news.jiukang.org
-2, news.tagtoo.co
 2, newyx.net
 2, nextacdn.top
 2, ngabq7df9.com
@@ -2227,7 +2233,6 @@ routing = 2
 2, plzahxycoctjxq.com
 2, pm.poqwua.cn
 2, po1c0tw4b2.com
-2, po3x411qe3.com
 2, podcxz.icu
 2, porqbb.icu
 2, pos.baidu.com
@@ -2239,7 +2244,6 @@ routing = 2
 2, ppshk.com
 2, ppsn1dzi3h.com
 2, pqurxlh7xk.com
-2, prescription55.top
 2, price.com.hk
 2, prndgif.com
 2, pro.iweihai.cn
@@ -2402,7 +2406,6 @@ routing = 2
 2, rl6b3zvtsk.com
 2, rlhhlp.icu
 2, rlr1ubj9u.com
-2, rltwz2cmo.com
 2, rmhfrtnd.com
 2, rn221.xyz
 2, rn30y7u7h.com
@@ -2441,6 +2444,7 @@ routing = 2
 2, s.go.sohu.com
 2, s.zixuntop.com
 2, s00hv1jp8.com
+2, s038i8oe9r.com
 2, s0khf11i8.com
 2, s1.dugoogle.com
 2, s1.hanlinzhijia.com
@@ -2547,7 +2551,6 @@ routing = 2
 2, sub.powerapple.com
 2, subtrahend70.com
 2, suhfnjm.com
-2, sums.suning.com
 2, super.cat898.com
 2, super.kdnet.net
 2, surmount35.com
@@ -2568,7 +2571,6 @@ routing = 2
 2, t9j3lrvrv.com
 2, ta7088hrd.com
 2, ta7tfk0o2h.com
-2, tableware66.com
 2, tad.suning.com
 2, tagtoo.co
 2, taiverturena.com
@@ -2579,6 +2581,7 @@ routing = 2
 2, tc7y2avdw2.com
 2, tcmxmlu.com
 2, tdlop7tsme.com
+2, te4k34oqgm.com
 2, tech.jiukang.org
 2, tecraccimk.com
 2, tek3shnfk.com
@@ -2610,6 +2613,7 @@ routing = 2
 2, tjv251109ads.com
 2, tjv260529xxx.com
 2, tk.504pk.com
+2, tk11rxjhvm.com
 2, tkll12181nb.com
 2, tljsxt.icu
 2, tlomdebs.com
@@ -2650,7 +2654,6 @@ routing = 2
 2, tu2.taohuaimg.com
 2, tu2024020388.com
 2, tu3168509469.cc
-2, tu4038097360.cc
 2, tu6boqunqq.com
 2, tupmsen.com
 2, tuxcpf6pq.com
@@ -2728,11 +2731,11 @@ routing = 2
 2, union-wifi.com
 2, union.china.com.cn
 2, union.yihaodian.com
-2, unionli.com
 2, uniway.cn.com
 2, unjrkrxme.com
 2, unpkg.com
 2, unqm8c9dfk.com
+2, unqvaof.xyz
 2, untitled.dwstatic.com
 2, upk8rvnck.com
 2, uqtwyajmw.com
@@ -2861,7 +2864,6 @@ routing = 2
 2, wde0a1qrm.com
 2, wdp5rczwlp.com
 2, web.900.la
-2, web8.net
 2, webkaka.com
 2, wenhua.jiaoshou.com
 2, wew.dushiwenxue.net
@@ -2887,6 +2889,7 @@ routing = 2
 2, wowad.wow-classic.com
 2, wr.yiyouliao.com
 2, wral.cn
+2, wrdo8dl9bb.com
 2, wrsy5mdrj1.com
 2, ws.wenshenxiu.com
 2, wsa1ov5uo.com
@@ -2978,7 +2981,6 @@ routing = 2
 2, xs.houyi.baofeng.net
 2, xs27ycutl.com
 2, xsdnb.com
-2, xspxdhkcaplhza.com
 2, xssncc2tv.com
 2, xt8esrr.com
 2, xtorbk1g3f.com
@@ -3016,7 +3018,6 @@ routing = 2
 2, yemmealngv.com
 2, yg6p1tskn.com
 2, ygcmsecmzzhaup.com
-2, ygg1e0gmc.com
 2, yhtpsy8888.cc
 2, yi.ximizi.com
 2, yijiuningyia.gushiwen.org
@@ -3051,6 +3052,7 @@ routing = 2
 2, yuhn5w31n.com
 2, ywxc.net
 2, yx1.managershare.com
+2, yxgpywaskxbogz.com
 2, yxtmums.com
 2, yy18.info
 2, yylady.cn
@@ -3070,7 +3072,6 @@ routing = 2
 2, z3vkcnj9f.com
 2, z5c4tnjw6p.com
 2, z93grqmdaq.com
-2, z9o0rgee8.com
 2, zalwlz.icu
 2, zantainet.com
 2, zb4ohbnsf9.com
