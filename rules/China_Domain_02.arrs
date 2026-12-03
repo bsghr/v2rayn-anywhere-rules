@@ -1,10 +1,13 @@
 # NAME: China_Domain_02
 # GENERATED-FOR: Anywhere Routing Rule Set
-# RULES: 10209
+# RULES: 10213
 # SOURCE: Loyalsoldier/v2ray-rules-dat
 
 name = China_Domain_02
 routing = 1
+2, xunwangba.com
+2, xunwei.tm
+2, xunweihc.com
 2, xunxi.com
 2, xunxiang.site
 2, xunxu.com
@@ -3721,6 +3724,7 @@ routing = 1
 2, yoyokko.com
 2, yoyoogo.com
 2, yoyosc.com
+2, yoyoticket.com
 2, yoyotown.com
 2, yoyou.com
 2, yoytang.com

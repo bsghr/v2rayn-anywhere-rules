@@ -1,6 +1,6 @@
 # NAME: Meta
 # GENERATED-FOR: Anywhere Routing Rule Set
-# RULES: 556
+# RULES: 557
 # SOURCE: Loyalsoldier/v2ray-rules-dat
 
 name = Meta
@@ -536,6 +536,7 @@ routing = 1
 2, threads.com
 2, threads.net
 2, toplayerserver.com
+2, vibes.ai
 2, viewpointsfromfacebook.com
 2, wa.me
 2, web-instagram.net
