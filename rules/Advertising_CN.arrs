@@ -1,6 +1,6 @@
 # NAME: Advertising_CN
 # GENERATED-FOR: Anywhere Routing Rule Set
-# RULES: 3579
+# RULES: 3578
 # SOURCE: Loyalsoldier/v2ray-rules-dat
 
 name = Advertising_CN
@@ -79,6 +79,7 @@ routing = 2
 2, 0x79jjyph7.com
 2, 0xr7ii3df.com
 2, 0xxbtt1ov.com
+2, 0yfqg4qm0.com
 2, 0yjeii25x4.com
 2, 0yu3bxtqv.com
 2, 1.07swz.com
@@ -109,6 +110,7 @@ routing = 2
 2, 1.i999d.cn
 2, 1.isanxia.com
 2, 1.jeasyui.net
+2, 1.jiangzheba.com
 2, 1.jiqie.cn
 2, 1.jushtong.com
 2, 1.kuaidiwo.cn
@@ -437,7 +439,6 @@ routing = 2
 2, 4ro76m7k2n.com
 2, 4u079hpvl.com
 2, 4vzi54g47.com
-2, 4w3ol467n.com
 2, 4w54d7rjg.com
 2, 4wbvq8yl2.com
 2, 4wym8gups.com
@@ -738,6 +739,7 @@ routing = 2
 2, 9ck9umcyvt.com
 2, 9dehzr5d2i.com
 2, 9dl3w12u5.com
+2, 9e09x6pgkh.com
 2, 9ep0z3su1e.com
 2, 9eys3zjja.com
 2, 9f0v3lpzag.com
@@ -959,7 +961,6 @@ routing = 2
 2, adzp.cn
 2, aennovzd.com
 2, aeonoizq67.com
-2, aeqfjsa.icu
 2, aexoao7lg6.com
 2, af1tsjdta.com
 2, affection28.top
@@ -1258,6 +1259,7 @@ routing = 2
 2, c7bijgz6zr.com
 2, c81.ipanocloud.com
 2, c8q27tqnaw.com
+2, c8usy2ixx.com
 2, c918sslye.com
 2, c9pgryrmt4.com
 2, ca.yangshengtv.com
@@ -1459,6 +1461,7 @@ routing = 2
 2, dehudoz.com
 2, deliver.ifeng.com
 2, delivery.wasu.cn
+2, dell.com
 2, devll8j4n.com
 2, df33iyey8.com
 2, df6m7fvrds.com
@@ -1795,7 +1798,6 @@ routing = 2
 2, gbiltuj8w.com
 2, gcgcvbr52.com
 2, gchk5bcnaz.com
-2, gcqgmgq.com
 2, gcvns12jp.com
 2, gd.189.cn
 2, gd.ct10000.com
@@ -1845,7 +1847,7 @@ routing = 2
 2, gjqtsjmz1f.com
 2, gk1.582582.com
 2, gk1.zjbiz.net
-2, gkhergik.com
+2, gkhvwn.com
 2, gklsfigkom.com
 2, gkryjuqq3.com
 2, gkvjmx3xf.com
@@ -1860,6 +1862,7 @@ routing = 2
 2, gnla02051qp.com
 2, go.hangzhou.com.cn
 2, godloveme.cn
+2, gohgn02231la.com
 2, gohgn02261la.com
 2, gold.szonline.net
 2, goqix4lm5.com
@@ -1920,11 +1923,11 @@ routing = 2
 2, hanlinzhijia.net
 2, haokoubei.top
 2, hapic1.zhuangxiu22.com
-2, hawthorn33.top
 2, hb287nh0w.com
 2, hc1kycrud.com
 2, hcbbsoss.oss-cn-hangzhou.aliyuncs.com
 2, hcf5yqdq3.com
+2, hcirentgh.360doc.cn
 2, hcl6pwowqv.com
 2, hcp5dq18h.com
 2, hcyo99iyr.com
@@ -2720,7 +2723,6 @@ routing = 2
 2, puata.info
 2, pub.funshion.com
 2, pugzutzi.com
-2, puma.com
 2, pup8b209b2.com
 2, putmtmkfjbitxzlhijfc.top
 2, pv.dakawm.cc
@@ -2763,7 +2765,6 @@ routing = 2
 2, qfc8iw6zn.com
 2, qgckb3ov46.com
 2, qgvvtce98.com
-2, qhres.com
 2, qiey8zrxz.com
 2, qifacaisklop.com
 2, qifake.com
@@ -2776,7 +2777,6 @@ routing = 2
 2, qkfywghv.com
 2, ql.uzuzuz.com
 2, qlplayerr.cyou
-2, qls7v6jd3.com
 2, qmarcani.com
 2, qmeqraen.com
 2, qnw0cru1i5.com
@@ -2927,6 +2927,7 @@ routing = 2
 2, sdnc.top
 2, sdveio8xk2.com
 2, semicircle59.com
+2, seminar87.com
 2, sexy-more.com
 2, sf5yzh4yqz.com
 2, sfajs30mmk.com
@@ -2956,13 +2957,13 @@ routing = 2
 2, sledgehammer09.com
 2, slprwfs5k.com
 2, sm-cloud.yunsafe.top
+2, smashing64.com
 2, smqg05dab.com
 2, smuc.cnnfootballclub.com
 2, snmytvt.com
 2, so.auto999.cn
 2, so.com
 2, solicitor44.com
-2, solution97.com
 2, sp.dnqc.com
 2, spanner44.com
 2, spcode.baidu.com
@@ -2998,7 +2999,6 @@ routing = 2
 2, su4wxsrtku.com
 2, sub.powerapple.com
 2, subtrahend70.com
-2, suhfnjm.com
 2, super.cat898.com
 2, super.kdnet.net
 2, surmount35.com
@@ -3283,7 +3283,6 @@ routing = 2
 2, w19lu17a2.com
 2, w3.ting55.com
 2, w4b52osbr5.com
-2, w4nw434j7n.com
 2, w4p6yyta9s.com
 2, w505cb.cc
 2, w537a7.cc
@@ -3342,7 +3341,6 @@ routing = 2
 2, wsa1ov5uo.com
 2, wsbjknoa.com
 2, wubizigeng.com
-2, wueyninj7r.com
 2, wuliao.chzsport.cn
 2, wuliao.epro.sogou.com
 2, wuliao.juqingba.cn
@@ -3526,6 +3524,7 @@ routing = 2
 2, zexudnxmjadlzg.com
 2, zg.mmyuer.com
 2, zgisp.net
+2, zgm1.com
 2, zgqsc3shr.com
 2, zgttfnkcztzpjc.com
 2, zgzxm.weathercn.com
