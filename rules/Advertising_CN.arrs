@@ -1,6 +1,6 @@
 # NAME: Advertising_CN
 # GENERATED-FOR: Anywhere Routing Rule Set
-# RULES: 3578
+# RULES: 3567
 # SOURCE: Loyalsoldier/v2ray-rules-dat
 
 name = Advertising_CN
@@ -79,7 +79,6 @@ routing = 2
 2, 0x79jjyph7.com
 2, 0xr7ii3df.com
 2, 0xxbtt1ov.com
-2, 0yfqg4qm0.com
 2, 0yjeii25x4.com
 2, 0yu3bxtqv.com
 2, 1.07swz.com
@@ -204,7 +203,6 @@ routing = 2
 2, 1nvnkyg65.com
 2, 1nvxl968le.com
 2, 1ny5gaksj8.com
-2, 1o057bolbb.com
 2, 1o0g85u7k1.com
 2, 1o1nuqbjea.com
 2, 1o23ptd0sv.com
@@ -296,6 +294,7 @@ routing = 2
 2, 2ormhhabgb.com
 2, 2pbskwnni.com
 2, 2pqma2nuv.com
+2, 2q09zlupl7.com
 2, 2r1jqii2c.com
 2, 2s5rm8cz8p.com
 2, 2top98spp.shop
@@ -410,7 +409,6 @@ routing = 2
 2, 4cxup4kp3c.com
 2, 4d45i6p0g.com
 2, 4d9f09z8c.com
-2, 4djkbk96r4.com
 2, 4eyn3s9wj.com
 2, 4f1z98lfk.com
 2, 4fd0jlybx.com
@@ -565,7 +563,6 @@ routing = 2
 2, 6iiz8ni96v.com
 2, 6iwulft12t.com
 2, 6iyq4atled.com
-2, 6j7ywcn8sx.com
 2, 6k1alauto.com
 2, 6knlhnjfv.com
 2, 6lcb0f6wt.com
@@ -573,6 +570,7 @@ routing = 2
 2, 6mdgv1kmj.com
 2, 6mrhrbfqw9.com
 2, 6mujth3wgx.com
+2, 6n2443d64.com
 2, 6n528aywi9.com
 2, 6o04ylee62.com
 2, 6o2k80jf8w.com
@@ -817,6 +815,7 @@ routing = 2
 2, a.tyncar.com
 2, a.wanzhuang.com
 2, a.wifi33.com
+2, a.wzu.com
 2, a.xixiyishu.com
 2, a.xue126.com
 2, a.xuezizhai.com
@@ -840,7 +839,6 @@ routing = 2
 2, a1.firefoxchina.cn
 2, a1.lshou.com
 2, a1.q6u.com
-2, a1.qqan.com
 2, a1.shusanqi.com
 2, a1.sumiaowang.com
 2, a1.syfj.net
@@ -865,7 +863,6 @@ routing = 2
 2, a9i8pbrx1.com
 2, aa.gushiwen.org
 2, aa.xiangxiangmf.com
-2, aa2hzrmu9.com
 2, aa3zx8wko.top
 2, aa4jq9non.com
 2, aa52jm08ly.com
@@ -980,6 +977,7 @@ routing = 2
 2, ajvznxaox.com
 2, ak7ko01zs.com
 2, akcuqkr.com
+2, akh4js54f.com
 2, al.newxue.com
 2, al1n6v56m.com
 2, alhgxftiz.com
@@ -1000,7 +998,6 @@ routing = 2
 2, ams.fx678.com
 2, anews7.nvwu.com
 2, anixwallpaper.com
-2, annulment10.top
 2, anoneko.com
 2, anqv97upx.com
 2, anyshare.icu
@@ -1015,7 +1012,6 @@ routing = 2
 2, aq0vs4ftni.com
 2, aqc.gucheng.com
 2, aqu61vxb4.com
-2, artjnley.com
 2, as1.m.hao123.com
 2, as1.wenku.baidu.com
 2, ashow.pcpop.com
@@ -1236,6 +1232,7 @@ routing = 2
 2, c.tvsou.com
 2, c0leri9om.com
 2, c0nmelm3y2.com
+2, c0udfslov.com
 2, c1.4qx.net
 2, c1.chajiaotong.com
 2, c1.china.cn
@@ -1424,7 +1421,6 @@ routing = 2
 2, d6y6etzkk.com
 2, d7w6tvhhww.com
 2, d89sze2uu.com
-2, d8oh0sebl8.com
 2, d984u5wqh.com
 2, d9zkof.com
 2, d9zx24n0d.com
@@ -1680,6 +1676,7 @@ routing = 2
 2, favourite74.com
 2, fbolloiwd.com
 2, fc.3dmgame.com
+2, fco896oi39.com
 2, fddmimp37.com
 2, fdfghgfdd.yunqishi.net
 2, fdfjxhpqxxjdby.com
@@ -1715,7 +1712,6 @@ routing = 2
 2, fmnmuuo7c.com
 2, fnrvva9u4z.com
 2, fnrx51ueo.com
-2, foremost57.top
 2, foreveryoung.gz01.bdysite.com
 2, fotao9.com
 2, fp.nanrenwo.net
@@ -1862,7 +1858,6 @@ routing = 2
 2, gnla02051qp.com
 2, go.hangzhou.com.cn
 2, godloveme.cn
-2, gohgn02231la.com
 2, gohgn02261la.com
 2, gold.szonline.net
 2, goqix4lm5.com
@@ -1984,7 +1979,6 @@ routing = 2
 2, https-filtering-check.adtidy.org
 2, huaban.com
 2, hubcloud.com.cn
-2, hugo3c.tw
 2, humiliatedaboveboardwho.com
 2, hunzlj.icu
 2, hupu.com
@@ -2299,7 +2293,6 @@ routing = 2
 2, ktgyslaux8.com
 2, kthul22k2z.com
 2, ku8d1fla8.com
-2, kuerlefc.com
 2, kugoucdn.com
 2, kuheju.com
 2, kusjw4wqj.com
@@ -2659,7 +2652,6 @@ routing = 2
 2, panda.kdnet.net
 2, panmeme.com
 2, panyh123456.cn
-2, parallelepiped48.com
 2, pb.shuxigua.com
 2, pbeldhnbk.com
 2, pbuuzazvrw.com
@@ -2777,7 +2769,6 @@ routing = 2
 2, qkfywghv.com
 2, ql.uzuzuz.com
 2, qlplayerr.cyou
-2, qmarcani.com
 2, qmeqraen.com
 2, qnw0cru1i5.com
 2, qnywjs.buzz
@@ -2837,6 +2828,7 @@ routing = 2
 2, requisite57.com
 2, rescission77.top
 2, resource.baomihua.com
+2, restroom23.com
 2, retrieval-bd.duote.com
 2, rf23ecvf4.com
 2, rfi50ystf0.com
@@ -2850,6 +2842,7 @@ routing = 2
 2, riilabmhzs.icu
 2, riilowasuc.icu
 2, riptgxsype.com
+2, riveter29.com
 2, rj0hrgrbeo.com
 2, rkrhfl.icu
 2, rl6b3zvtsk.com
@@ -3002,7 +2995,6 @@ routing = 2
 2, super.cat898.com
 2, super.kdnet.net
 2, surmount35.com
-2, swkqmcv.com
 2, swovtny444.com
 2, swqerog.com
 2, symptom39.com
@@ -3019,7 +3011,6 @@ routing = 2
 2, t77uhajw5f.com
 2, t8yctltd8s.com
 2, t9j3lrvrv.com
-2, ta7088hrd.com
 2, ta7tfk0o2h.com
 2, tad.suning.com
 2, tagtoo.co
@@ -3042,7 +3033,6 @@ routing = 2
 2, tfgfgtm.com
 2, tfhpxv.icu
 2, tftwrvvavlpjjq.com
-2, tggrurcutf.com
 2, tgxpdr.icu
 2, theretenoned.com
 2, theta.sogoucdn.com
@@ -3074,14 +3064,12 @@ routing = 2
 2, tnz8mdste.com
 2, to8to.com
 2, tocologist44.top
-2, todayapp.tv
 2, tofqldmutnvdda.com
 2, tongj.xilu.com
 2, top2099.com
 2, tp.sgcn.com
 2, tp.suppercacheimages.top
 2, tpvqrzryebtfhu.com
-2, tqbjevhkgw.icu
 2, trafficjam.cn
 2, trapezoid76.com
 2, traveling76.com
@@ -3256,7 +3244,6 @@ routing = 2
 2, vrzuhj.icu
 2, vsbdvf.icu
 2, vsjalz.icu
-2, vsvgpr.icu
 2, vtrabj.icu
 2, vuhhryua.com
 2, vul4a3k0kt.com
@@ -3379,6 +3366,7 @@ routing = 2
 2, xdnjqtn.com
 2, xdxqw9nnr.com
 2, xdyn03071jy.com
+2, xdyn03101jy.com
 2, xdyn03111jy.com
 2, xeb3x4yj4t.com
 2, xf80vxk3rc.com
@@ -3406,6 +3394,7 @@ routing = 2
 2, xmm.wxc.cc
 2, xn--2ss830adjbqy7h.xn--fiqs8s
 2, xnemz1rc5j.com
+2, xnnz4zl7q.com
 2, xnrinp.icu
 2, xopldz.icu
 2, xoqloz3tk.com
@@ -3421,7 +3410,6 @@ routing = 2
 2, xsdnb.com
 2, xssncc2tv.com
 2, xsyhy.cn
-2, xt8esrr.com
 2, xtorbk1g3f.com
 2, xu919zz2i.com
 2, xue.zbyw.cn
@@ -3453,6 +3441,7 @@ routing = 2
 2, y84shrg6ui.com
 2, yatemy.cn
 2, ybbreqrake.com
+2, ycrzo5n1vj.com
 2, yehrrtjop.com
 2, yellowjm.com
 2, yemmealngv.com
@@ -3540,6 +3529,7 @@ routing = 2
 2, zitdymshto.icu
 2, zjflf9epfe.com
 2, zjjfmf9m3q.com
+2, zjklt4ei4.com
 2, zjliloveyou.ixiunv.com
 2, zju16obqzy.com
 2, zk.91post.com
@@ -3567,7 +3557,6 @@ routing = 2
 2, zttrpnhufhdxno.com
 2, ztyumn.ifeng.com
 2, zujtlj.icu
-2, zulphaqaq.in
 2, zuowen.hydcd.com
 2, zv5h2l1qdi.com
 2, zvhtzl.icu
